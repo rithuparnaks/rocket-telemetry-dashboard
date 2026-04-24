@@ -1,0 +1,7 @@
+timestamp,event,severity,detail
+2026-04-24 09:30:00,T-0 Liftoff,info,Vehicle cleared tower and entered programmed ascent.
+2026-04-24 09:31:00,Roll Program,info,Guidance adjusted azimuth toward orbital insertion corridor.
+2026-04-24 09:32:00,Max-Q Advisory,warning,Dynamic pressure nearing peak loads within expected envelope.
+2026-04-24 09:33:00,Stage 1 Propulsion Stable,info,All nine engines reporting nominal chamber performance.
+2026-04-24 09:34:00,Fuel Margin Check,info,Propellant reserves remain above ascent prediction curve.
+2026-04-24 09:35:00,Orbit Burn Prep,info,Avionics locked next burn profile and navigation alignment.
